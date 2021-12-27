@@ -1,3 +1,42 @@
+# 2021-12-26
+The group makes their way to the Hall of Illusions in search of Candlefoot the Mime. On our way, we pass the Caliope and donate a few buttons to the goblin running it for some extra peppy music. Outside the Hall of Illusions is an enchanted wooden sculpture of Tasha, which ruins a halfling's attempt at an engagement by causing his fiancé-to-be to laugh at his proposal. He gets incredibly upset and runs into the Hall of Illusions without getting his card punched. The party gets their cards punched and go in after him.
+
+The mirrors inside have mystical effects on one's appearance, making you seem realistically older, younger, fatter, taller, etc. We find the halfling whispering to a little get wearing a pig mask (inside the mirror?). As soon as she sees us, she runs away. Some of the party recall seeing a similar girl the last time they were here, around the time they lost whatever they lost. We meet the halfling male, named Ruben, and escort him back outside to get his card punched. Once he's out, he meets his fiancé who assures him that she didn't mean to laugh at him and of course she'll marry him. We enjoy the rest of the Hall of Illusions.
+
+After exiting the hall, we talk to Candlefoot. We learn, through his exquisite miming skills, that a Kenku stole his voice. We also learn that he likes Mr Light and Mr Witch as bosses, possibly negating him as an accomplice in our plans, but still a good source of information. The party goes to Silversong Lake to see Palasha, the mermaid of Candlefoot's crush.
+
+Palasha has a beautiful singing voice, but her performance is interrupted by a heckler who shapeshifts a few times. The party catches a sign that the heckler is a Kenku and gives chase. We subdue the Kenku, who introduces herself as Kettlestream. She claims that she hasn't been able to contact her mistress (Zybilna), that there is something wrong at the carnival, and that no one seems to care. We learn that Zybilna is a powerful fae queen, which likely makes Kettlestream a warlock. We ask that Kettlestream give Candlefoot his voice back and we'll help her investigate whatever is wrong with the carnival. She agrees to help.
+
+The group heads back to Palasha to get a read on whether she likes Candlefoot or not. She thinks he's alright and certainly appreciates how big of a fan he is of her. We head back to Candlefoot who appreciates getting his voice back (still not sure how that all happened). Candlefoot is able to give us Mr Witch's schedule and tell us that he hates disrupted schedules and violence. We found a time in his schedule that he'd be away from Mr Light and hatch our plan.
+
+While confirming that Kettlestream is on board, she's back to the usual method of Kenku communication of mimicry. During our conversation, she quotes Mr Light and Mr Witch and reveals that she overheard them talking about the Hourglass Coven and how they won't be pleased with what's happening at the carnival or something. We put a few clues together and realize that the carnival is run behind the scenes by a coven of fae hags, possibly pointing at the hags that Charlie and Tully had visions of after fixing the carousel.
+
+Our Plan:
+* Kettlestream disguises herself as Mr Light
+* Charlie uses Minor Illusion to project Mr Light's voice from her
+* Kettlestream approaches Mr Witch and claims that something bad has happened to one of the attractions
+* On the way to the attraction, where Tully and Hiatus are playing the part of angry customers, Lavender will pickpocket Mr Witch's pocket watch
+* We use the watch to negotiate whatever information we can out of Mr Witch about what's going on and where our lost items are
+
+We have an extra hour of time at the carnival. Hiatus and Lavender go to the Mine of Mystery in search of a problem to solve so they can possibly get visions of hags of their own. Charlie and Tully head off to the carnival games. Hiatus and Lavender don't find a mystery, but the horrifying ride does curse them both with 8 nights worth of nightmares. Charlie and Tully do very well at the poetry contest, staring contest, feather counting contest, and goblin wrestling contest. They win:
+* A pair of leprechaun boots which wound up with Lavender
+* Two small toy spiders that work as Spell Scrolls of Spider Climb which wound up with Charlie
+* One packet of pixie dust which will grant Flight for 1 minute which also wound up with Charlie
+
+As one final step in our plan, the group heads back to Lost & Found and recruits Dirlagraun the displacer beast to aid in their heist. Dirlagraun will approach Mr Witch soon after Kettlestream does and lend credence to whatever disaster we have fabricated.
+
+The group successfully executes the heist and steals the watch. We agree to meet with Mr Witch at the Hall of Illusions after the crowning of the Witchlight Monarch to discuss our terms.
+
+Hiatus is crowned the Witchlight Monarch and takes part in the elaborate parade, but is unable to keep the crown after the celebration is over.
+
+Mr Light and Mr Witch meet us at the Hall of Illusions. They still can't talk about what's going on, but they say that can "get us started on the right path." They tell us a rhyme that turns one of the mirrors into a portal into the Faewild and we step through. Charlie goes last and gives Mr Witch his watch back. Before he steps through, the pair leave us with an ominous quote.
+> Mine the rule of 3: Future, Present, Past  
+> Find the alicorn and free the dormant Queen at last
+
+And Charlie steps through the portal.
+
+LEVEL 2!!!!
+
 # 2021-12-05
 The Carnival is a wonderous place, not unlike Willy Wonka's. The ticket booth, for some reason, has free tickets reserved for us. We remember various things about the carnival, including 3 major events:
 * Opening

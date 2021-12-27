@@ -17,4 +17,6 @@
 * Burly - bugbear who works security
 
 # Patrons
-Viro - Lost boy
+* Viro - Lost boy who was in the care of Dirlgraun for a time
+* Kettlesteam - Kenku mischief-maker
+* Zybilna - patron of Kettlesteam
