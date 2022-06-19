@@ -1,3 +1,16 @@
+# 2022-06-19
+We made it into the Fey Wild. Lavender watched a hot air balloon crash into the swamp. We went to investigate and found the balloon hanging off a leaning tower. We made a lot of noise and attracted the attention of two large snakes. We defeated the snakes and found a Fairy Dragon named Sir Talavar in the balloon. He says that the key to his cage is with a goblin named Jingle Jangle. He was a prisoner of Bavlorna and knows that she has two sisters in the Hourglass Coven. They used a special cauldron that stopped time long enough for them to trap Zybilna and take over this section of the Fae Wild. We resolve to help get Sir Talavar out of his cage. We forage for food and find some goodies. We set out.
+
+We encounter a walking...house(?) We meet an elderly woman named Tsu. The house is apparently an inn and she is apparently not associated with the hags. This is the "Inn at the End of the Road". We enjoy some stew and learn of the three rules of the Fey Wild: Hospitality, Reciprocity, and Ownership. We leave and head for the hill where Sir Talavar has been pointing us. We encounter some walking trees, who welcome us to Telemee Hill. Jingle Jangle lives up here, supposedly, in the key-shaped cave. We enter the cave.
+
+The cave is FULL of keys. We meet Jingle Jangle, who has a coat made of keys. JJ is more than happy to give us the key we need, if we go and take care of come brigands she's been having trouble with. We free Sir Talavar and he gifts us his Tiny Sword. We head off to see if we can deal with the brigands. The leader of the brigands is Longscarf. He can be identified by him wearing a Bright Blue Scarf and moves as fast as lightning.
+
+The best guide in Hither is Clabberjaw, a pincer-handed scarecrow. He knows the way to Thither, which is ruled by Granny Nightshade.
+
+We encounter a small group of hobgoblins on stilts gathering eggs from the swampbed. They're nice.
+
+We make our way across the stone causeway towards the brigand headquarters. We spend a bit of planning, then decide to walk up towards the hideout and see what happens. We are promptly joined by a hooded figure, who turns out to be Longscarf. His theme song starts planning and we start fighting.
+
 # 2021-12-26
 The group makes their way to the Hall of Illusions in search of Candlefoot the Mime. On our way, we pass the Caliope and donate a few buttons to the goblin running it for some extra peppy music. Outside the Hall of Illusions is an enchanted wooden sculpture of Tasha, which ruins a halfling's attempt at an engagement by causing his fiancé-to-be to laugh at his proposal. He gets incredibly upset and runs into the Hall of Illusions without getting his card punched. The party gets their cards punched and go in after him.
 

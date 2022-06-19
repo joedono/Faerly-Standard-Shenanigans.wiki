@@ -7,6 +7,13 @@ One of Mr Witch's mentions before the party went through the portal was to find 
 # Dormant Queen
 The other of Mr Witch's mentions was to "Free the dormant queen at last." Could possibly refer to Zybilna, the fae queen and patron of Kettlestream, who hasn't been heard from in a while.
 
+# Jingle Jangle
+We found a fairy dragon named Sir Talavar in the Fae Wild, locked in a magical cage. The key is supposedly with a goblin named Jingle Jangle. The dragon was a prisoner of Bavlorna Blightstraw.
+
+---
+
+# COMPLETED
+
 # Steal from the Boss
 In order to recover what we lost, we need to get Mr Light or Mr Witch to talk more than they are able. In order to do that, Burly the Bugbear suggests that we steal something important from them: Mr Witch's watch or Mr Light's stick. Mr Light uses the stick to bestow the Witchlight Monarch with their title.
 

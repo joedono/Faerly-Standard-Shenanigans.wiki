@@ -20,3 +20,6 @@
 * Viro - Lost boy who was in the care of Dirlgraun for a time
 * Kettlesteam - Kenku mischief-maker
 * Zybilna - patron of Kettlesteam
+
+# Fae Wild
+* Sir Talavar - Fairy Dragon that we rescued from a crashed balloon. Former prisoner of Bavlorna Blightstraw. Serves the Summer Queen.
