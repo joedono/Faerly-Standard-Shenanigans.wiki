@@ -7,10 +7,15 @@ One of Mr Witch's mentions before the party went through the portal was to find 
 # Dormant Queen
 The other of Mr Witch's mentions was to "Free the dormant queen at last." Could possibly refer to Zybilna, the fae queen and patron of Kettlestream, who hasn't been heard from in a while.
 
+# Brigand Longscarf
+We're on the path to take down Brigand Longscarf for being a general menace to society.
+
+---
+
 # Jingle Jangle
 We found a fairy dragon named Sir Talavar in the Fae Wild, locked in a magical cage. The key is supposedly with a goblin named Jingle Jangle. The dragon was a prisoner of Bavlorna Blightstraw.
 
----
+**COMPLETED** - Jingle Jangle was very friendly and freely let us borrow the key to unlock Sir Talavar's cage. Sir Talavar gave us his +1 Dagger and flew away.
 
 # COMPLETED
 
