@@ -1,3 +1,24 @@
+# 2022-07-31
+We start the fight with Agdan Longscarf. We lose and are knocked unconscious.
+
+We wake up in hanging cages outside Bavlorna's cottage over a lake. Charlie talks with a naked satyr named Vancel. He seems cheerful enough. His clothes were taken by Longscarf's brigands. Lavender successfully picks the lock his cage and starts on the other ones. He almost drops his thieves' tools, before finishing unlocking the other cages. We discuss what to do next and elect to go towards the tree. Charlie senses his lost item inside the cottage. The tree has pixies living in it that shoot us with toothpicks. Hiatus decides to set the tree on fire, and it comes to life and starts attacking us. We flee.
+
+We find a hut where someone asks for us to "slide the note under the door". We try another hut and we find Vlonk, the "stablemaster" of someone named Gullup's mount, a giant toad. The toad just regurgitated Vlonk, as part of a game. We ask him where we can stay for the night. He says we could present ourselves to King Gullup XIX and obtain his hospitality. Gullup resides in a nearby castle.
+
+We find a cauldron that's cooking something. It's locked with a password. It scuttles away before we can open it. The demon that's heating it gives us the password to unlock the cauldron in exchange for some dried wood. The password is "spittlespew". The liquid is a potion of polymorph or something. Tully and Lavender drink it and become giant frogs. We use them as mounts to get across the lake to Gullup's "castle". It's actually a gazebo.
+
+We present ourselves to the bullywog's court. Gullup entreats us to return a book to Bavlorna. Someone also passes Hiatus a note in a wine bottle. The note says "Find Illig, the Baron of Muckstump, at once. The revolution lives!" The king didn't notice.
+
+Charlie accepts the book and the quest. The king sets about getting us ready to meet Bavlorna. The king received the book from a darkling merchant who stole it from Bavlorna. It's the Big Book of Bad Blood. We head over to the palace for a long rest and to get dressed up to meet Bavlorna.
+
+Ilig lives in D16, where the bullywog who asked about sliding the note under the door.
+
+We take a long rest.
+
+Hiatus leaves on her own to visit Ilig the revolutionary noble. She is immediately inducted into the revoluation. Ilig and the others express their distaste for Gullup. Ilig outlines his "plan" to kill Gullup, which is to slip and stab Gullup in the eye. Hiatus notices a box with Bavlorna's name on it. They discuss outing Gullup's possession of the Book of Bad Blood to Bavlorna, and having her wrath make Gullup easier to deal with, if not getting rid of him entirely.
+
+Hiatus asks the rest of the party to stall. Charlie drinks the poly-potion during the fitting, and turns into a giant dragonfly. Everyone panics... then stops panicking. King Gullup is "missing." We are suddenly summoned by "King" Ilig I. Hiatus (and ONLY Hiatus) is awarded Ilig's old title, the Duke of Muckstump.
+
 # 2022-06-19
 We made it into the Fey Wild. Lavender watched a hot air balloon crash into the swamp. We went to investigate and found the balloon hanging off a leaning tower. We made a lot of noise and attracted the attention of two large snakes. We defeated the snakes and found a Fairy Dragon named Sir Talavar in the balloon. He says that the key to his cage is with a goblin named Jingle Jangle. He was a prisoner of Bavlorna and knows that she has two sisters in the Hourglass Coven. They used a special cauldron that stopped time long enough for them to trap Zybilna and take over this section of the Fae Wild. We resolve to help get Sir Talavar out of his cage. We forage for food and find some goodies. We set out.
 

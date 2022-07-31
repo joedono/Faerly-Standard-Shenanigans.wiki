@@ -7,17 +7,22 @@ One of Mr Witch's mentions before the party went through the portal was to find 
 # Dormant Queen
 The other of Mr Witch's mentions was to "Free the dormant queen at last." Could possibly refer to Zybilna, the fae queen and patron of Kettlestream, who hasn't been heard from in a while.
 
+# King Gullup's Book Quest
+The frog-king Gullup has come into possession of Bavlorna's books and wants us to return it. Maybe Charlie can use this as a favor that Bavlorna will return his lost thing to him.
+
+---
+
+# COMPLETED
+
 # Brigand Longscarf
 We're on the path to take down Brigand Longscarf for being a general menace to society.
 
----
+**FAILED** - Longscarf beat us soundly and stuck us in cages hanging on the side of Bavlorna's cottage
 
 # Jingle Jangle
 We found a fairy dragon named Sir Talavar in the Fae Wild, locked in a magical cage. The key is supposedly with a goblin named Jingle Jangle. The dragon was a prisoner of Bavlorna Blightstraw.
 
 **COMPLETED** - Jingle Jangle was very friendly and freely let us borrow the key to unlock Sir Talavar's cage. Sir Talavar gave us his +1 Dagger and flew away.
-
-# COMPLETED
 
 # Steal from the Boss
 In order to recover what we lost, we need to get Mr Light or Mr Witch to talk more than they are able. In order to do that, Burly the Bugbear suggests that we steal something important from them: Mr Witch's watch or Mr Light's stick. Mr Light uses the stick to bestow the Witchlight Monarch with their title.
