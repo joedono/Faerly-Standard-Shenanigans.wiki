@@ -1,3 +1,26 @@
+# 2022-11-12
+The party elects to explore Downfall a little more. Charlie still wants to go into Bavlorna's hut to retrieve his lost item.
+
+We meet a weird onion kid with lobster hands who is "talking" to a row of severed bullywog heads. It's Clabberjaw, the "best guide in Hither" that we heard about from Jingle Jangle. He was talking about Agdan and Glorious Stag-Skull. He knows where Scabatha lives, and mentions that a fire damaged the balloon nearby. The owner of the balloon is Bavlorna. Lavender asks about the bullywog heads, who all declare themselves baron of this and that. Clabberjaw's real head, a stag skull, was taken by Agden Longscarf.
+
+We leave and go to the Balloon Factory, where they are repairing the balloon that was damaged in the fire. The building is leaking smoke. Inside looks ike the aftermath of an explosion. There are small fires everywhere. A bullywog is fighting the fire and desperately yells for help. There are six tiny black bouncing objects around the room. We start fighting the fire and the bouncing enchanted coals. We succeed and start asking about why the coals were bouncing around on their own. The grateful bullywog gives us a broach in the shape of a fly, which would earn us favor with King Gullup (who is dead...lol). Bavlorna was trying to keep a serpent in a cage with a stick. He is talking about Sir Talavar (apparently), who came in with a local rebel, and stirred up trouble in an escape attempt.
+
+We leave and head across a stepping stone bridge. Tully flies down and investigates the bridge. We each start crossing. One of the stones wakes up when Tully steps on it and yells at her for being rude. Lavender attempts to swim and is attacked by a pair of merrow (feral merfolk). We manage to survive and get to the other side, making friends with a rock man.
+
+We investigate a hot air balloon. It is heavily damaged. A bullywog is attempting to repair the balloon by sewing the holes shut. Another bullywog is steadying the first ones ladder. Tully antagonizes the frog mounts, and one of them eats him. Hiatus acts quickly and gets him out. We convince the frog to drag us in a canoe to Bavlorna's Cottage.
+
+We enter the cottage in the basement. Charlie investigates the basement, and potentially finds a mimic disguised as a hat. Lavender finds a weird horse skeleton. It's a taxadermy laboratory, but most of the animals are combined together. We investigate the mirror in the pool. It appears to be the same sort that we walked through to get to the Fae Wild. We don't know the passphrase to activate it. We investigated a little more and found the stairs up, and a room with a cupboard with an hourglass on it. We find a bunch of things in the cupboard: buttons, handwritten letters addressed to other people, old belts, flower, a chipped teacup, and a horseshoe. We go upstairs.
+
+We enter a hallway full of portraits. Charlie finds a mirror with Transmutation magic and advises everyone to stay away from it (despite it actually being a secret door). Lavender finds several boxes full of mummified pixies. We find a disturbing dining room. We find a copper pipe contraption. It's a brewery and there is terrible booze everywhere. Charlie is confused why adults would drink this stuff.
+
+We then find the kitchen and find a butcher trying to kill and capture a pair of vultures, presumably to cook. Lavender shoots one of the vultures down. Tully goes after the other one and takes it down. We learn that Bavlorna is somewhere in her study with a "darkling" and that she uses the well downstairs to bathe in. We find the freezer, which has a coffer in the middle that appears to be where the cold is coming from. Inside is a still-beating heart.
+
+We find a tall woman and a toad-creature having a conversation. The toad-like creature is Bavlorna. The other creature doesn't have a shadow. It is a darkling elder. Bavlorna wants us to "fix her pool" and get her package of taxidermy supplies from the bullywogs. We leave to fix her pool. Tully has a run-in with a wasp nest and takes a lot of damage.
+
+The pool is lightly acidic, which leads Charlie to believe there is an Ooze creature at work. Charlie and the party start firing attacks into the well. We do see signs of the ooze as we attack it. The ooze consumes Lavender. We manage to defeat it before Lavender fully dies. We stabilize Lavender, head to the palace, and take a long rest.
+
+Our next mission is to find Bavlorna's taxidermy supplies, which we found in Ilig's hut, but the bullywogs never delivered them to her.
+
 # 2022-07-31
 We start the fight with Agdan Longscarf. We lose and are knocked unconscious.
 

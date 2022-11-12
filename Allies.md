@@ -15,6 +15,7 @@
 * Palasha - singing mermaid
 * Northwind - treant who runs the Dragonfly Rides
 * Burly - bugbear who works security
+* Iggwilve - Another name for Tasha. As in, Tasha's Hideous Laughter
 
 # Patrons
 * Viro - Lost boy who was in the care of Dirlgraun for a time

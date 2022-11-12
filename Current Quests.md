@@ -7,12 +7,17 @@ One of Mr Witch's mentions before the party went through the portal was to find 
 # Dormant Queen
 The other of Mr Witch's mentions was to "Free the dormant queen at last." Could possibly refer to Zybilna, the fae queen and patron of Kettlestream, who hasn't been heard from in a while.
 
-# King Gullup's Book Quest
-The frog-king Gullup has come into possession of Bavlorna's books and wants us to return it. Maybe Charlie can use this as a favor that Bavlorna will return his lost thing to him.
+# Clabberjaw's Head
+Clabberjaw, a onion-headed scarecrow who has proven himself helpful to us, lost his head to Agden Longscarf.
 
 ---
 
 # COMPLETED
+
+# King Gullup's Book Quest
+The frog-king Gullup has come into possession of Bavlorna's books and wants us to return it. Maybe Charlie can use this as a favor that Bavlorna will return his lost thing to him.
+
+**FAILED** - We gave the book to Ilig the bullywog, who gave it back to Bavlorna, but didn't get any credit for it, so we don't have any leverage or an owed favor from Bavlorna.
 
 # Brigand Longscarf
 We're on the path to take down Brigand Longscarf for being a general menace to society.
